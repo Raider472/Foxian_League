@@ -6,7 +6,7 @@
         <description>A hulkarash's tusk. Traders pay handsomely for samples like this. While somewhat unwieldy as a melee weapon, it still hits quite hard.</description>
         <possessionCount>1</possessionCount>
         <graphicData>
-            <texPath>Things/Item/Special/MastodonTusk</texPath>
+            <texPath>Things/Items/FL_HulkarashTusk/FL_HulkarashTusk</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <equippedAngleOffset>-20</equippedAngleOffset>
