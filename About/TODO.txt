@@ -12,4 +12,4 @@ fox spider and elephant
 TODO
 Add Compat to new staff when texture is done for melee animation + VEF angle
 Test if cat is compatible in multiplayer
-loadfoalder should only load def and not both
+loadfoalder should only load def and not both + .dll should be commited

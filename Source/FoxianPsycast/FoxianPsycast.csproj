@@ -7,7 +7,7 @@
     <AssemblyTitle>FoxianPsycast</AssemblyTitle>
     <Product>FoxianPsycast</Product>
     <Copyright>Copyright ©  2026</Copyright>
-    <OutputPath>..\..\1.7\Mods\VPE\Assemblies\</OutputPath>
+    <OutputPath>..\..\Mods\VPE\1.7\Assemblies\</OutputPath>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <DebugType>embedded</DebugType>
